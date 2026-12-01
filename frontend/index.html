@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>skenain — Personal Style & Smart Wardrobe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/css/base_auth_quiz.css" />
+  <link rel="stylesheet" href="/static/css/space_wardrobe.css" />
+  <link rel="stylesheet" href="/static/css/outfits_detail.css" />
+</head>
+<body>
+  <header id="app-header" class="site-header"></header>
+
+  <main id="app-main">
+    <section id="view-discover" class="view-section"></section>
+    <section id="view-quiz" class="view-section hidden"></section>
+    <section id="view-space" class="view-section hidden"></section>
+    <section id="view-outfits" class="view-section hidden"></section>
+    <section id="view-detail" class="view-section hidden"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark">skenain</span>
+        <p>Personal styling and digital wardrobe curation built for everyday wear.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#discover" onclick="event.preventDefault();Skenain.navigate('discover')">Discover</a>
+        <a href="#quiz" onclick="event.preventDefault();Skenain.navigate('quiz')">Style Quiz</a>
+        <a href="#space" onclick="event.preventDefault();Skenain.navigate('space')">Style Space</a>
+        <a href="#outfits" onclick="event.preventDefault();Skenain.navigate('outfits')">Personal Edit</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-container"></div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/svg_studio.js"></script>
+  <script src="/static/js/auth_quiz.js"></script>
+  <script src="/static/js/wardrobe_space.js"></script>
+  <script src="/static/js/outfits_view.js"></script>
+</body>
+</html>
